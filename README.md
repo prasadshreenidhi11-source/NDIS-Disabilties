@@ -1,17 +1,41 @@
-# React + Vite
+# NDIS Disability Support Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> Support that fits around your life, presented with a 3D hero.
 
-Currently, two official plugins are available:
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_site-2ea44f?style=for-the-badge)](https://ndis-disable-web.vercel.app) ![Stack](https://img.shields.io/badge/Built_with-React-61DAFB?style=for-the-badge)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Preview
 
-## React Compiler
+<img width="1887" height="1022" alt="NDIS Disability Support Landing Page hero section" src="https://github.com/user-attachments/assets/42eddd4d-731f-4d30-a93c-d7adf589e28d" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About
 
-## Expanding the Oxlint configuration
+A calm, clear landing page that explains a support service from first call to first shift.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-<img width="1887" height="1022" alt="image" src="https://github.com/user-attachments/assets/42eddd4d-731f-4d30-a93c-d7adf589e28d" />
+## Features
+
+- 3D hero scene
+- Services and How It Works steps
+- Why Choose Us and participant stories
+- Contact call to action
+
+## Tech stack
+
+React · Vite · Three.js · React Three Fiber · Framer Motion
+
+## Run it locally
+
+Requires Node.js 20 or newer.
+
+```bash
+git clone https://github.com/prasadshreenidhi11-source/NDIS-Disabilties.git
+cd NDIS-Disabilties
+npm install
+npm run dev
+```
+
+Then open http://localhost:5173.
+
+## Author
+
+**Shreenidhi Prasad** · [GitHub](https://github.com/prasadshreenidhi11-source)
